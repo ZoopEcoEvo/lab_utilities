@@ -350,3 +350,5 @@ id,date,species,code,action,person,abundance,volume_l,note,logged_at
 20261201160842-g95qfo,2026-12-01,Skistodiaptomus pallidus,CPCT,water_change,Jackson,Low,2,,2026-12-01T16:08:42.046Z
 20261202190057-7s2alz,2026-12-01,Skistodiaptomus pallidus,LLPA,fed,AH,Low,,"mainly early copepodite and nauplii, some adults, few gravid females",2026-12-02T19:00:57.281Z
 20261202190057-awf08l,2026-12-01,Skistodiaptomus pallidus,LLPA,water_change,AH,Low,4,"mainly early copepodite and nauplii, some adults, few gravid females",2026-12-02T19:00:57.281Z
+20261202190110-0jv94m,2026-12-01,Skistodiaptomus pallidus,HPPA,fed,AH,Low,,"many gravid females, early stage copepodites",2026-12-02T19:01:10.262Z
+20261202190110-l0x2pw,2026-12-01,Skistodiaptomus pallidus,HPPA,water_change,AH,Low,2,"many gravid females, early stage copepodites",2026-12-02T19:01:10.262Z
