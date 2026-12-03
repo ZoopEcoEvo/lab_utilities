@@ -360,3 +360,5 @@ id,date,species,code,action,person,abundance,volume_l,note,logged_at
 20261202194704-13lqix,2026-12-02,Skistodiaptomus pallidus,CPCO2,water_change,Zeba,,4,,2026-12-02T19:47:04.383Z
 20261203160228-0nsrnl,2026-12-03,Skistodiaptomus pallidus,LOMA,fed,Nathan,Very Low,,,2026-12-03T16:02:28.784Z
 20261203160228-qmw1mj,2026-12-03,Skistodiaptomus pallidus,LOMA,water_change,Nathan,Very Low,2,,2026-12-03T16:02:28.784Z
+20261203160937-va00kq,2026-12-03,Skistodiaptomus pallidus,KMCO,fed,Nathan,Low,,,2026-12-03T16:09:37.273Z
+20261203160937-g5liaa,2026-12-03,Skistodiaptomus pallidus,KMCO,water_change,Nathan,Low,2,,2026-12-03T16:09:37.273Z
