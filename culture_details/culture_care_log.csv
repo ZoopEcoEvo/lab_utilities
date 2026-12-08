@@ -392,3 +392,5 @@ id,date,species,code,action,person,abundance,volume_l,note,logged_at
 20261207171029-gyjn2b,2026-12-07,Skistodiaptomus pallidus,SLMA,fed,Jackson,,,,2026-12-07T17:10:29.687Z
 20261207171033-arvv6i,2026-12-07,Skistodiaptomus pallidus,LOMA,fed,Jackson,,,,2026-12-07T17:10:33.487Z
 20261207171038-v5gl8a,2026-12-07,Leptodiaptomus siciloides,BRNY,fed,Jackson,,,,2026-12-07T17:10:38.637Z
+20261208161110-oitrpt,2026-12-08,Skistodiaptomus pallidus,NPNE,fed,Jackson,Very Low,,,2026-12-08T16:11:10.070Z
+20261208161110-vajt3k,2026-12-08,Skistodiaptomus pallidus,NPNE,water_change,Jackson,Very Low,4,,2026-12-08T16:11:10.070Z
