@@ -398,3 +398,5 @@ id,date,species,code,action,person,abundance,volume_l,note,logged_at
 20261208161137-u0z2rq,2026-12-08,Skistodiaptomus pallidus,HPPA,water_change,Jackson,Low,2,,2026-12-08T16:11:37.818Z
 20261209050732-ffbcd4,2026-12-08,Skistodiaptomus pallidus,KMCO,fed,AH,Very Low,,"mostly adults, few gravid females",2026-12-09T05:07:32.605Z
 20261209050732-iunmqa,2026-12-08,Skistodiaptomus pallidus,KMCO,water_change,AH,Very Low,2,"mostly adults, few gravid females",2026-12-09T05:07:32.605Z
+20261209050804-vywm4q,2026-12-08,Skistodiaptomus pallidus,CPCT,fed,AH,Very Low,,"~5 gravid females, some other adults, few other stages",2026-12-09T05:08:04.173Z
+20261209050804-0r3jmf,2026-12-08,Skistodiaptomus pallidus,CPCT,water_change,AH,Very Low,2,"~5 gravid females, some other adults, few other stages",2026-12-09T05:08:04.173Z
