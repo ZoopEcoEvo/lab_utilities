@@ -7,7 +7,7 @@ format:
     number-sections: false
     code-overflow: wrap
 author: "YOUR NAME"
-date: "`r Sys.Date()`"
+date: today
 ---
 
 ### Report Instructions
