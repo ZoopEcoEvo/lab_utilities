@@ -446,3 +446,5 @@ id,date,species,code,action,person,abundance,volume_l,note,logged_at
 20261215234824-r67rvo,2026-12-15,Skistodiaptomus pallidus,CPCO1,water_change,AH,Low,7,,2026-12-15T23:48:24.233Z
 20261216181339-2nxor3,2026-12-16,Skistodiaptomus pallidus,NPNE,fed,Jackson,Low,,,2026-12-16T18:13:39.206Z
 20261216181339-btnuuu,2026-12-16,Skistodiaptomus pallidus,NPNE,water_change,Jackson,Low,4,,2026-12-16T18:13:39.206Z
+20261216191709-6o1xhk,2026-12-16,Skistodiaptomus pallidus,CPCO2,fed,Jose,Low,,Most algae removed,2026-12-16T19:17:09.917Z
+20261216191709-djw7yf,2026-12-16,Skistodiaptomus pallidus,CPCO2,water_change,Jose,Low,4,Most algae removed,2026-12-16T19:17:09.917Z
