@@ -499,3 +499,5 @@ id,date,species,code,action,person,abundance,volume_l,note,logged_at
 20261229175008-p5fwcc,2026-12-29,Skistodiaptomus pallidus,GLCO,water_change,Jackson,Very Low,2,Less than 10 adults left,2026-12-29T17:50:08.003Z
 20261229175054-mxrc7b,2026-12-29,Leptodiaptomus siciloides,BRNY,fed,Jackson,Medium,,,2026-12-29T17:50:54.264Z
 20261229175054-smw66s,2026-12-29,Leptodiaptomus siciloides,BRNY,water_change,Jackson,Medium,8,,2026-12-29T17:50:54.264Z
+20261229175115-9wgdry,2026-12-29,Skistodiaptomus pallidus,NPNE,fed,Jackson,Low,,,2026-12-29T17:51:15.881Z
+20261229175115-xsyiob,2026-12-29,Skistodiaptomus pallidus,NPNE,water_change,Jackson,Low,4,,2026-12-29T17:51:15.881Z
