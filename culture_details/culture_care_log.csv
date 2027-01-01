@@ -501,3 +501,5 @@ id,date,species,code,action,person,abundance,volume_l,note,logged_at
 20261229175054-smw66s,2026-12-29,Leptodiaptomus siciloides,BRNY,water_change,Jackson,Medium,8,,2026-12-29T17:50:54.264Z
 20261229175115-9wgdry,2026-12-29,Skistodiaptomus pallidus,NPNE,fed,Jackson,Low,,,2026-12-29T17:51:15.881Z
 20261229175115-xsyiob,2026-12-29,Skistodiaptomus pallidus,NPNE,water_change,Jackson,Low,4,,2026-12-29T17:51:15.881Z
+20270101181020-a5w11h,2027-01-01,Skistodiaptomus pallidus,HPPA,fed,Jose,Low,,"Lots of algae present, some removed.",2027-01-01T18:10:20.852Z
+20270101181020-onnith,2027-01-01,Skistodiaptomus pallidus,HPPA,water_change,Jose,Low,2,"Lots of algae present, some removed.",2027-01-01T18:10:20.852Z
